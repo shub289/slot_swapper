@@ -49,8 +49,7 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/tanmay34567/SlotSwapper.git
-cd SlotSwapper
+[git clone https://github.com/abhik3373/slot_swapper.git)
 ```
 
 ### 2. Backend Setup
@@ -299,9 +298,6 @@ Contributions are welcome! Please follow these steps:
 
 This project is licensed under the **MIT License** - see the LICENSE file for details.
 
-## 👥 Authors
-
-- **Tanmay** - [@tanmay34567](https://github.com/tanmay34567)
 
 ## 🙏 Acknowledgments
 
